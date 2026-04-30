@@ -1,0 +1,281 @@
+/* =========================
+   GOOGLE FONT IMPORT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400&family=Urbanist:wght@700&display=swap');
+
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+    /* Colors */
+    --color-primary: #252525 !important;
+    --color-light: #E9E9E9 !important;
+
+    /* Typography */
+    --font-heading: 'Urbanist', sans-serif !important;
+    --font-body: 'Poppins', sans-serif !important;
+
+    /* Font Sizes */
+    --fs-h1: 32px !important;
+    --fs-h2: 28px !important;
+    --fs-h3: 24px !important;
+    --fs-text: 14px !important;
+    --fs-navbar: 15px !important;
+
+    /* Font Weight */
+    --fw-bold: 700 !important;
+    --fw-regular: 400 !important;
+
+    /* Layout */
+    --container-width: 1280px !important;
+    --section-padding: 50px !important;
+}
+
+
+/* =========================
+   RESET DASAR
+========================= */
+* {
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+}
+
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: var(--font-body) !important;
+    font-size: var(--fs-text) !important;
+    font-weight: var(--fw-regular) !important;
+    color: var(--color-primary) !important;
+    background-color: var(--color-light) !important;
+    scroll-behavior: smooth !important;
+}
+
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+h1, h2, h3 {
+    font-family: var(--font-heading) !important;
+    font-weight: var(--fw-bold) !important;
+    color: var(--color-primary) !important;
+}
+
+h1 {
+    font-size: var(--fs-h1) !important;
+}
+
+h2 {
+    font-size: var(--fs-h2) !important;
+}
+
+h3 {
+    font-size: var(--fs-h3) !important;
+}
+
+p {
+    font-size: var(--fs-text) !important;
+    font-weight: var(--fw-regular) !important;
+}
+
+.text-bold{
+    font-size: var(--fs-text) !important;
+    font-weight: var(--fw-bold) !important;
+}
+
+
+/* =========================
+   CONTAINER (OVERRIDE BOOTSTRAP)
+========================= */
+.container {
+    max-width: var(--container-width) !important;
+    margin: 0 auto !important;
+    padding: var(--section-padding) !important;
+}
+
+
+/* =========================
+   SECTION SPACING
+========================= */
+.section {
+    padding: var(--section-padding) !important;
+}
+
+
+/* =========================
+   NAVBAR CUSTOM
+========================= */
+.text-navbar {
+    font-size: var(--fs-navbar) !important;
+    font-family: var(--font-body) !important;
+    text-decoration: none !important;
+    color: var(--color-primary) !important;
+}
+
+.navbar-brand {
+    font-family: var(--font-heading) !important;
+    font-weight: var(--fw-bold) !important;
+}
+
+.navbar-icon{
+    display: flex !important;
+    align-items: center !important;
+}
+
+.navbar-menu{
+    gap: 20px !important;
+}
+
+.navbar-icon img{
+    width: 40px !important;
+    height: 40px !important;
+}
+
+.navbar-icon {
+    gap: 30px !important;
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative !important;
+    display: inline-block !important;
+}
+
+.dropdown-trigger {
+    cursor: pointer !important;
+}
+
+.dropdown-menu {
+    display: none !important;
+    position: absolute !important;
+    right: 0 !important;
+    top: 100% !important;
+    background-color: var(--color-white) !important;
+    min-width: 120px !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important;
+    border-radius: 4px !important;
+    z-index: 1001 !important;
+}
+
+.dropdown-menu a {
+    display: block !important;
+    padding: 10px 16px !important;
+    color: var(--color-black) !important;
+    text-decoration: none !important;
+    font-size: 14px !important;
+}
+
+.dropdown-menu a:hover {
+    background-color: #f0f0f0 !important;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block !important;
+}
+
+/* Homepage */
+.hero-banner {
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 10px !important;
+    ;
+}
+
+.loop-card{
+    background-color: var(--color-primary) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    box-shadow: 0px 0px 5px 2px var(--color-primary);
+    -webkit-box-shadow: 0px 0px 5px 2px var(--color-primary);
+    -moz-box-shadow: 0px 0px 5px 2px var(--color-primary);
+}
+
+.card{
+    padding: 20px !important;
+}
+
+.card-grid{
+    row-gap: 30px !important;
+}
+
+.row-cols-4>*{
+    width: 23% !important;
+}
+
+/* About */
+
+.img-abt{
+    width: 100% !important;
+    height: 268px !important;
+    border-radius: 10px !important;
+    background-image: url('../images/IMG_1139.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.img-abt-2{
+    width: 100% !important;
+    height: 268px !important;
+    border-radius: 10px !important;
+    background-image: url('../images/IMG_1134.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.image-section{
+    gap: 30px !important;
+}
+
+.header-section{
+    padding-block: 70px !important;
+}
+
+/* =========================
+   BUTTON BASIC CUSTOM
+========================= */
+.btn-custom {
+    background-color: var(--color-primary) !important;
+    color: var(--color-light) !important;
+    border: none !important;
+    padding: 10px 20px !important;
+    font-size: var(--fs-text) !important;
+    transition: 0.3s ease !important;
+    border-color: var(--color-light) !important;
+    border-radius: 100px !important;
+    text-decoration: none !important;
+}
+
+.btn-custom:hover {
+    background-color: #444 !important;
+}
+
+
+/* =========================
+   CARD BASIC (OPTIONAL)
+========================= */
+.card-custom {
+    background-color: var(--color-primary) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 20px !important;
+}
+
+
+/* =========================
+   UTILITY CLASS TAMBAHAN
+========================= */
+.text-center {
+    text-align: center !important;
+}
+
+.mt-50 {
+    margin-top: 50px !important;
+}
+
+.mb-50 {
+    margin-bottom: 50px !important;
+}
